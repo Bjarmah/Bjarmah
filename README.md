@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://benedict-armah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-benedict--armah.vercel.app-D9822B?style=flat-square&labelColor=121210" alt="Portfolio" /></a>
-  <a href="https://benedict-armah.vercel.app/cv/Benedict_Armah_CV_v5.pdf"><img src="https://img.shields.io/badge/Curriculum%20Vitae-v5%20PDF-F0ECE3?style=flat-square&labelColor=121210" alt="CV v5 PDF" /></a>
+  <a href="https://benedict-armah.vercel.app/cv/Benedict_Armah_CV_v5.1.pdf"><img src="https://img.shields.io/badge/Curriculum%20Vitae-v5.1%20PDF-F0ECE3?style=flat-square&labelColor=121210" alt="CV v5.1 PDF" /></a>
   <a href="https://orcid.org/0009-0001-2602-4188"><img src="https://img.shields.io/badge/ORCID-0009--0001--2602--4188-938E85?style=flat-square&labelColor=121210" alt="ORCID" /></a>
   <a href="https://linkedin.com/in/Bjarmah"><img src="https://img.shields.io/badge/LinkedIn-Bjarmah-938E85?style=flat-square&labelColor=121210" alt="LinkedIn" /></a>
   <a href="mailto:bjarmah1@gmail.com"><img src="https://img.shields.io/badge/Email-bjarmah1%40gmail.com-938E85?style=flat-square&labelColor=121210" alt="Email" /></a>
@@ -51,5 +51,5 @@ MPhil Computer Science researcher at the **University of Cape Coast (UCC)**, Gha
 ---
 
 <p align="center">
-  <sub>Cape Coast, Ghana · <a href="https://benedict-armah.vercel.app">benedict-armah.vercel.app</a> · <a href="https://orcid.org/0009-0001-2602-4188">ORCID 0009-0001-2602-4188</a> · <a href="https://benedict-armah.vercel.app/cv/Benedict_Armah_CV_v5.pdf">Download CV (v5)</a></sub>
+  <sub>Cape Coast, Ghana · <a href="https://benedict-armah.vercel.app">benedict-armah.vercel.app</a> · <a href="https://orcid.org/0009-0001-2602-4188">ORCID 0009-0001-2602-4188</a> · <a href="https://benedict-armah.vercel.app/cv/Benedict_Armah_CV_v5.1.pdf">Download CV (v5.1)</a></sub>
 </p>
