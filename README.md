@@ -1,25 +1,53 @@
-# 💫 About Me:
-🔭 Starting my Masters in Computer Science<br>👯 🤝 Will probably post most of my projects here<br>🌱 I’m currently learning Computer vision<br>💬 Potentially might choose something ML/AI to work on. <br>⚡ Fun fact, The first computer mouse was made of wood
+<p align="center">
+  <a href="https://benedict-armah.vercel.app">
+    <img src="./assets/header.svg" alt="Benedict Jason Armah — Applied AI & Computer Vision" width="100%" />
+  </a>
+</p>
 
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Bajex) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Bjarmah) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bjarmah1@gmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Bjarmah&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Bjarmah&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bjarmah&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Bjarmah&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <a href="https://benedict-armah.vercel.app"><img src="https://img.shields.io/badge/Portfolio-benedict--armah.vercel.app-D9822B?style=flat-square&labelColor=121210" alt="Portfolio" /></a>
+  <a href="https://benedict-armah.vercel.app/cv/Benedict_Armah_CV_v5.pdf"><img src="https://img.shields.io/badge/Curriculum%20Vitae-v5%20PDF-F0ECE3?style=flat-square&labelColor=121210" alt="CV v5 PDF" /></a>
+  <a href="https://linkedin.com/in/Bjarmah"><img src="https://img.shields.io/badge/LinkedIn-Bjarmah-938E85?style=flat-square&labelColor=121210" alt="LinkedIn" /></a>
+  <a href="mailto:bjarmah1@gmail.com"><img src="https://img.shields.io/badge/Email-bjarmah1%40gmail.com-938E85?style=flat-square&labelColor=121210" alt="Email" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Bjarmah&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Bjarmah) 
+### Focus
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+MPhil Computer Science researcher at the **University of Cape Coast (UCC)**, Ghana (BSc Computer Science & Engineering, UMaT). I work on **robust computer vision**, **low-budget repair of AI-generated image detectors**, and **practical applied AI systems** backed by locked evaluation protocols and automated testing.
+
+- **Research (Submitted · Deep Learning Indaba 2027 / IJCAI Special Volume):** Co-author on *Weight-Space Programming and Fine-Tuning for Low-Budget Repair of AI-Generated Image Detectors* (frozen CLIP ViT-L/14-quickgelu on TrueFake faces after social-media recompression), followed by a separate SHA-256 locked 5,000-face confirmation study with cut-off reset and a 1,000-photo unshared guard.
+- **Computer Vision Craft:** Bridging classical geometry and signal processing (homography warps, from-scratch 2D-DCT JPEG codecs, Sobel/Laplacian/Canny/2D-FFT) with modern deep vision (Vision Transformers, attention rollout, neural image steganography).
+- **Shipped Engineering:** Production anti-proxy campus attendance infrastructure (`Flask`, `SQLite`, 110 automated `pytest` + `Playwright` checks), ultra-lightweight local-first AI desktop tools (`Ollama` / `Gemini` fallback, Win32 UI Automation), and interactive browser CV labs.
+
+---
+
+### Featured Research & Shipped Work
+
+| Project | Domain | Summary & Verified Proof | Access |
+| :--- | :--- | :--- | :--- |
+| **[Interactive Portfolio & CV Labs](https://github.com/Bjarmah/portfolio)** | WebGL · Live CV | Drag-to-orbit 3D CLIP latent manifold, live 3×3 Sobel/Laplacian/YCbCr/4× pixel-kernel loupe, 8×8 2D-DCT codec, homography warp, and detector-repair confirmation lab. | [Live Site](https://benedict-armah.vercel.app) · [Repo](https://github.com/Bjarmah/portfolio) |
+| **Low-Budget AI-Image Detector Repair** | ML Research | Submitted to DLI 2027 (old faces, fixed cut-off: Head A `25.2% → 22.1%`, Head B `20.9% → 17.8%` via FWSP reimpl.). Separate 5,000-face confirmation with reset + 1,000-photo guard: Head A `22.4% → 13.5%` *(unplanned pick; 5/40 draws worse)*, Head B `17.4% → 13.3%` *(11/40 worse)*. | [Interactive Lab](https://benedict-armah.vercel.app/#research) |
+| **[QR Attendance](https://github.com/Bjarmah/QR_Attendance)** | Full-Stack Security | Deployed campus attendance platform with 20s rotating QR tokens, Haversine geofencing, multi-store device fingerprinting, privacy-first distance storage, and **110 automated checks** (50 `pytest` + 60 multi-phone GPS `Playwright`). | [Repo](https://github.com/Bjarmah/QR_Attendance) |
+| **[JPEG 2D-DCT Codec & Visualizer](https://github.com/Bjarmah/JPeg_Compression)** | Signal Processing | Zero-dependency from-scratch JPEG pipeline in Vanilla JS: `RGB → YCbCr`, `4:2:0` chroma subsampling, `8×8` 2D-DCT, Annex K.1 quantization, zig-zag RLE, and Huffman bit-packing to `.jcv` binary + Node unit tests. | [Repo](https://github.com/Bjarmah/JPeg_Compression) · [Live Lab](https://benedict-armah.vercel.app/#vision-lab) |
+| **[Hand-Tracked RPS](https://github.com/Bjarmah/HandTracking_cV2)** | Real-Time CV | Two-player webcam gesture recognition using 21-point MediaPipe hand landmarks and multi-frame temporal flicker smoothing. | [Repo](https://github.com/Bjarmah/HandTracking_cV2) |
+| **Perspective Document Scanner & Neural Steganography** | Classical + Deep CV | Zero-GPU OpenCV 4-point homography scanner (live IP/webcam stability auto-capture, Streamlit lab, CLI) & PyTorch Prep/Hiding/Reveal RGB steganography with amplified residual maps. | [Live Demos](https://benedict-armah.vercel.app/#vision-lab) |
+| **Local-First Applied AI Suite** | Applied AI Systems | `downloads-organizer` (hybrid heuristic/Ollama/Gemini router, SHA-256 dedup, benchmark eval, undo), `quill-assist` (~2 MB idle RAM academic editor), & `<0.05 ms` Win32 UIA / Chrome MV3 AI-Mode paste bridges. | [Dossier](https://benedict-armah.vercel.app/#works) |
+
+---
+
+### Current Stack
+
+| Layer | Technologies & Practices |
+| :--- | :--- |
+| **Vision & Deep Learning** | `PyTorch` · `Torchvision` · `CLIP ViT-L/14` · `JAX (ViT)` · `OpenCV` · `MediaPipe` · `NumPy` · `SciPy` · `Scikit-Learn` · `2D-DCT / 2D-FFT` · `Homography` |
+| **Experimental Rigor** | Locked Evaluation Protocols · Bootstrap CIs & Holm Correction · Failure-Mode Audits · Reproducible Ablation Pipelines · `Pandas` · `LaTeX` |
+| **Backend, AI & Systems** | `Python` · `Java` · `TypeScript` · `Flask` · `PostgreSQL` · `SQLite` · `Ollama` · `Gemini API` · `AutoHotkey v2` · `Win32 UI Automation` · `Chrome MV3` |
+| **Web, Graphics & QA** | `React` · `Vite` · `Three.js / WebGL / GLSL` · `GSAP` · `Lenis` · `HTML5 Canvas` · `Pytest` · `Playwright` · `Streamlit` · `Vercel` |
+
+---
+
+<p align="center">
+  <sub>Cape Coast, Ghana · <a href="https://benedict-armah.vercel.app">benedict-armah.vercel.app</a> · <a href="https://benedict-armah.vercel.app/cv/Benedict_Armah_CV_v5.pdf">Download CV (v5)</a></sub>
+</p>
